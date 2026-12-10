@@ -26,7 +26,7 @@ Three years ago, I wrote my first `console.log("Hello World")` — today I build
 
 👾 **Open to:** Freelance projects and full-time roles.
 
-🧠 **Currently obsessed with:** Building AI features that actually ship — **RAG pipelines**, **AI agents** with tool calling, and **OCR + LLM** workflows like the one behind [MedLens](https://medlens.shaluambasta.in/). On the infra side, going deeper on **Kubernetes**.
+🧠 **Currently obsessed with:** Building AI features that actually ship — **RAG pipelines**, **AI agents** with tool calling, and **OCR + LLM** workflows like the one behind [MedsLens](https://medslens.shaluambasta.in/). On the infra side, going deeper on **Kubernetes**.
 
 🔥 **Hot take:** The best code is the code your future self won't curse at. I write for maintainability first, cleverness second.
 
